@@ -1,0 +1,13 @@
+{
+    "id": "https://openalex.org/W4221143046",
+    "doi": "https://doi.org/10.48550/arxiv.2201.11903",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "display_name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "relevance_score": 4223.406,
+    "publication_year": 2022,
+    "publication_date": "2022-01-01",
+    "ids": {
+      "openalex": "https://openalex.org/W4221143046",
+      "doi": "https://doi.org/10.48550/arxiv.2201.11903"
+    }
+}

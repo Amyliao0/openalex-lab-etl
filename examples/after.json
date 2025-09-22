@@ -1,0 +1,15 @@
+{
+    "source": "openalex",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "title_norm": "chain of thought prompting elicits reasoning in large language models",
+    "year": 2022,
+    "abstract": "We explore how generating a chain of thought -- series intermediate reasoning steps significantly improves the ability large language models to perform complex reasoning. In particular, we show such abilities emerge naturally in sufficiently via simple method called prompting, where few demonstrations are provided as exemplars prompting. Experiments on three that prompting performance range arithmetic, commonsense, and symbolic tasks. The empirical gains can be striking. For instance, 540B-parameter model with just eight achieves state art accuracy GSM8K benchmark math word problems, surpassing even finetuned GPT-3 verifier.",
+    "doi": "https://doi.org/10.48550/arxiv.2201.11903",
+    "openalex_id": "https://openalex.org/W4221143046",
+    "url": "https://arxiv.org/abs/2201.11903",
+    "match_group": "chain of thought prompting elicits reasoning in large language models",
+    "summary": "Chain-of-thought prompting significantly enhances large language models' complex reasoning abilities, achieving state-of-the-art results on benchmarks like GSM8K.",
+    "topic": "chain-of-thought reasoning",
+    "methods": "prompting, few-shot demonstrations",
+    "domain": "natural language processing"
+}
